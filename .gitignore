@@ -1,7 +1,24 @@
+# Node / Frontend
 node_modules/
+dist/
+
+# Images (optional - since you removed them)
+*.jpg
+*.jpeg
+*.png
+
+# Python
 __pycache__/
 *.pyc
-.env
+
+# Logs
 *.log
+
+# Environment
+.env
+
+# Database
 *.db
+
+# ML models (optional if large)
 *.pkl
